@@ -12,7 +12,7 @@
 
 **Project creator & founding architect:** **Alexander Nikolaevich Romaskevich** (Alexander Nikolaevich Romaskevich · RomaskevicH). [Authorship & contribution provenance](AUTHORS.md).
 
-Governed professional AI-agent architecture with dynamically assigned roles, bounded capabilities and multiple organizational structures.
+Universal Nano Core Agents (NCA) are the Owner's internal IMPERIAL Core team: governed AI agents with dynamically assigned internal roles, bounded capabilities and multiple organizational structures. LEGION is the distinct commercial professional workforce for paid customer work.
 
 **Status: architecture plus an offline synthetic policy exercise.** This
 exercise does not train or deploy autonomous agents or implement the live
@@ -24,6 +24,14 @@ Guardian Core / Approval Gateway. See [NCA simulation lab](nca_lab/README.md) an
 
 Alexander Romaskevich · RomaskevicH — founder-declared Architect, Owner and CEO of IMPERIAL Core. Both owner-maintained GitHub Pages sites provide 10 language versions. Their visibility on the public web is established; Google Search Console verification and indexing are separate, not claimed by these links.
 
+
+## Canonical workforce boundary
+
+**Universal Nano Core Agents (NCA)** are the internal team of the Owner and IMPERIAL Core, responsible for developing, operating, governing and protecting the ecosystem.
+
+**LEGION** is a distinct commercial professional AI-agent workforce, designed to perform paid customer assignments and generate revenue for IMPERIAL Core. It is not the Owner's internal NCA team. Shared software does not imply shared identity, membership, access or authority.
+
+Both operate within the Federated Multi-Orchestrator Architecture, with AI Passport, Enterprise Skills, Zero Trust, Guardian Core, Approval Gateway, Audit Ledger, Owner STOP, Public/Private Boundary and CRYPTO IMPERIAL Ecosystem Boundary. Client work does not grant access to the internal team or private core. These are architectural responsibilities, not a claim of live workers, paying customers or verified revenue.
 
 ## Founder and architectural authority
 
